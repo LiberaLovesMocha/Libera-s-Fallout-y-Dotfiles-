@@ -1,0 +1,22 @@
+[character]
+success_symbol = "[❯](bold #7ab830)"
+error_symbol = "[❯](bold #8a2020)"
+
+[directory]
+style = "#c8b87a"
+truncation_length = 3
+truncate_to_repo = false
+
+[git_branch]
+style = "#4a7a20"
+symbol = " "
+
+[git_status]
+style = "#8a2020"
+
+[cmd_duration]
+style = "#c8b87a"
+min_time = 500
+
+[line_break]
+disabled = false

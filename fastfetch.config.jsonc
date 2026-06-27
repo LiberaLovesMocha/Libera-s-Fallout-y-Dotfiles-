@@ -1,0 +1,22 @@
+{
+  "logo": {
+    "source": "/home/LiberaLovesMocha/ascii.txt",
+    "type": "file",
+    "color": {
+      "1": "yellow"
+    }
+  },
+  "display": {
+    "separator": "  "
+  },
+  "modules": [
+    "os",
+    "kernel",
+    "uptime",
+    "shell",
+    "terminal",
+    "cpu",
+    "memory",
+    "disk"
+  ]
+}
